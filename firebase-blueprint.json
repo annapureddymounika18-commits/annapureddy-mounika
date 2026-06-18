@@ -1,0 +1,67 @@
+{
+  "collections": [
+    {
+      "name": "users",
+      "fields": {
+        "uid": "string",
+        "email": "string",
+        "displayName": "string",
+        "photoURL": "string",
+        "createdAt": "timestamp",
+        "streak": "number",
+        "lastStudyDate": "timestamp",
+        "totalTimeSpent": "number"
+      }
+    },
+    {
+      "name": "study_history",
+      "fields": {
+        "userId": "string",
+        "topic": "string",
+        "type": "string",
+        "data": "map",
+        "timestamp": "timestamp"
+      }
+    },
+    {
+      "name": "bookmarks",
+      "fields": {
+        "userId": "string",
+        "type": "string",
+        "title": "string",
+        "data": "map",
+        "timestamp": "timestamp"
+      }
+    },
+    {
+      "name": "quiz_results",
+      "fields": {
+        "userId": "string",
+        "quizTitle": "string",
+        "score": "number",
+        "total": "number",
+        "timestamp": "timestamp"
+      }
+    },
+    {
+      "name": "reminders",
+      "fields": {
+        "userId": "string",
+        "title": "string",
+        "date": "timestamp",
+        "createdAt": "timestamp"
+      }
+    },
+    {
+      "name": "daily_challenges",
+      "fields": {
+        "date": "string",
+        "subject": "string",
+        "question": "string",
+        "options": "array",
+        "correctAnswer": "string",
+        "explanation": "string"
+      }
+    }
+  ]
+}

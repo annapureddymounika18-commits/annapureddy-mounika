@@ -1,0 +1,6 @@
+{
+  "name": "mouNova AI",
+  "description": "An AI-powered study and exam preparation platform for technical subjects, featuring smart summaries, quiz generation, PYQ analysis, and an AI mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
